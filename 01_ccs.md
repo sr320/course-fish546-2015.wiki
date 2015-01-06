@@ -12,7 +12,7 @@
 
 
 ###Local Software
-* Git Bash for Windows (https://msysgit.github.io/)
+* [Git Bash for Windows](https://msysgit.github.io/)
 * [IPython](http://ipython.org)
 
 
