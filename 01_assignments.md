@@ -1,5 +1,5 @@
 #Week 1	
-*Reading*: BDS pgs 3-18    
+*Reading*: BDS pgs 3-18; [Unix Shell](via CSS - SC) via CSS    
 
 *Objective* - Set up repository, define project, determine primary platform(s) for data analysis and recording.
     
