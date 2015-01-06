@@ -303,12 +303,15 @@ and `ls` without any arguments shows us that directory's contents:
 ```
 $ pwd
 ```
+
 ``` 
 /users/nelle
 ```
+
 ```
 $ ls
 ```
+
 ```
 creatures  molecules           pizza.cfg
 data       north-pacific-gyre  solar.pdf
@@ -321,7 +324,8 @@ which is a bit misleading:
 the command doesn't change the directory,
 it changes the shell's idea of what directory we are in.
 
-```$ cd data
+```
+$ cd data
 ```
 
 `cd` doesn't print anything,
