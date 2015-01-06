@@ -1,0 +1,1 @@
+Weekly Assignments - 30% `      `  Weekly Project Progress - 30%   `      `  Product (Manuscript) - 40%
