@@ -1,1 +1,1 @@
-_Never give up!_
+[Home](https://github.com/sr320/fish546-2015/wiki)
