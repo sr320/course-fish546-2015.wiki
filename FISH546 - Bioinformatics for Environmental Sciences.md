@@ -1,19 +1,25 @@
 Winter 2015
 
-**Course Description**- This course will teach core computing skills as well as project specific approaches. Each student will be developing and completing a research project targetting journal article submission by the end of the Quarter.  There will be an emphasis on developing habits that increase automation which in turn will facilitate reproducibility. The course primary course platform will be GitHub, with each student creating their own repository. 
+**Course Description**- This course will teach core computing skills as well as project specific approaches. Each student will be developing and completing a research project targeting a product submission by the end of the Quarter.  There will be an emphasis on developing habits that increase automation which in turn will facilitate reproducibility. The primary course platform will be GitHub, with each student creating their own repository to document their efforts. 
 
 **Textbook**- The primary "textbook" for this course is _Bioinformatics Data Skills_
 Author: Vince Buffalo.
  
-**Grading**	(see below for scale) 	
+**Grading**	
 Weekly Assignments - 30% 	
 Weekly Project Progress - 30%	
-Product (Manuscript)	
-   Draft (week 5) - 20%		
-   Preprint (week 9) - 20%		
+Product (Manuscript)    
+   _Draft (week 5)_ - 20%		
+   _Preprint (week 9)_ - 20%	
    
-**Schedule**
+   	
+*week ends at 2pm Friday. 
+
+###Schedule   
 Week 1	
-Reading
-Objective - Set up repository, define project, determine primary platform(s) for data analysis and recording. 	
-Assignments- Issues # x-x
+*Reading*: BDS pgs 3-18    
+*Objective* - Set up repository, define project, determine primary platform(s) for data analysis and recording.    
+_Assignments_- Issues # x-x    
+_Project Progress_- Create notebook describing core datasets that will be downloaded.
+
+---
