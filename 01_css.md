@@ -7,7 +7,7 @@
 
 * [GitHub](https://github.com); Clients [Mac](https://mac.github.com) - [Windows](https://windows.github.com)
 * [iPlant Collaborative](http://www.iplantcollaborative.org)
-* [SQLShare](https://sqlshare.escience.washington.edu) _Google Account needed_
+* [SQLShare](https://sqlshare.escience.washington.edu) 
 * [Galaxy](https://usegalaxy.org)
 
 
@@ -32,7 +32,7 @@ iPlant Collaborative
 
 SQLShare   
   
-* Run Query to get all Proteins where name contains the word `immune`
+* Run Query to get all Proteins where name contains the word `immune` in the file `UniprotProtNamesReviewed_yes20130610`
 
 
 
