@@ -6,12 +6,12 @@ Winter 2015
 **Textbook**- The primary "textbook" for this course is _Bioinformatics Data Skills_
 Author: Vince Buffalo.
  
-**Grading**	
+**Grading**	   
 Weekly Assignments - 30% 	
 Weekly Project Progress - 30%	
 Product (Manuscript)    
-   _Draft (week 5)_ - 20%		
-   _Preprint (week 9)_ - 20%	
+   * _Draft (week 5)_ - 20%		
+   * _Preprint (week 9)_ - 20%	
    
    	
 *week ends at 2pm Friday. 
@@ -20,7 +20,7 @@ Product (Manuscript)
 Week 1	
 *Reading*: BDS pgs 3-18    
 *Objective* - Set up repository, define project, determine primary platform(s) for data analysis and recording.    
-_Assignments_- Issues # x-x    
+_Assignments_- Complete CSS_01 Tasks, Issues # x-x    
 _Project Progress_- Create notebook describing core datasets that will be downloaded.
 
 ---
