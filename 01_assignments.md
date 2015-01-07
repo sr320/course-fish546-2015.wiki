@@ -3,7 +3,7 @@
 
 *Objective* - Set up repository, define project, determine primary platform(s) for data analysis and recording.
     
-_Assignments_- [Complete CSS_01 Tasks](https://github.com/sr320/fish546-2015/wiki/01_css), Issues #[1] [1],[2] [2],[3] [3],[4] [4]    
+_Assignments_- [Complete CSS_01 Tasks](https://github.com/sr320/fish546-2015/wiki/01_ccs), Issues #[1] [1],[2] [2],[3] [3],[4] [4]    
 
 _Project Progress_- Create notebook describing core datasets that will be used for the course.
 
