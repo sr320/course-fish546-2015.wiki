@@ -1,5 +1,5 @@
 #Week 2	
-*Reading*: BDS **Setting up and Managing a Bioinformatics Project**21-33; **Git for Scientists** 63-79;   
+*Reading*: BDS **Setting up and Managing a Bioinformatics Project** 21-33; **Git for Scientists** 63-79;   
 
 *Objective* - Set up Project (see reading) and be confident with git and IPython.
     

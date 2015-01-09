@@ -39,3 +39,5 @@ While we have not really gone over yet. I great way to start playing with it (an
 * Zenodo currently has no automatic way of associating multiple releases from a single repo, but they plan to, see https://github.com/zenodo/zenodo/issues/34 and https://github.com/zenodo/zenodo/issues/41 If we give them some +1's maybe they'll do it faster?
 
 * You can manually associate the DOIs from multiple releases from a single repo on Zenodo using the method that Allison described.
+
+
