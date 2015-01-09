@@ -7,7 +7,7 @@ Notebooks
 [Jay](https://github.com/jldimond/fish546-2015)   
 [Sam](https://github.com/kubu4/fish546_2015)    
 [Will](https://github.com/willking2/fish546_W15)    
-[Lisa](https://github.com/lisa418/fish546-2015/wiki)      
+[Lisa](https://github.com/lisa418/fish546-2015)      
 Jake   
   
 ---
