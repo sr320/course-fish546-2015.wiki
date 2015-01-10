@@ -1,7 +1,8 @@
 #Week 2	
-*Reading*: Bioinformatic Data Analysis   
-**Setting up and Managing a Bioinformatics Project** 21-33;    
-**Git for Scientists** 63-79;   
+*Reading*:
+* **Setting up and Managing a Bioinformatics Project** BDS 21-33;    
+* **Git for Scientists** BDS 63-79;   
+* [Week 2 CCS](https://github.com/sr320/fish546-2015/wiki/02_ccs)
 
 *Objective* - Set up Project (see reading) and be confident with git and IPython.
     
