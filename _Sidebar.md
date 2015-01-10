@@ -1,8 +1,8 @@
-[Home](https://github.com/sr320/fish546-2015/wiki)   
-[Week 02 Assignments](https://github.com/sr320/fish546-2015/wiki/02_assignments)    
-[Week 02 CCS](https://github.com/sr320/fish546-2015/wiki/02_ccs)
-[Week 01 Assignments](https://github.com/sr320/fish546-2015/wiki/01_assignments)    
-[Week 01 CCS](https://github.com/sr320/fish546-2015/wiki/01_ccs)
+[Home](https://github.com/sr320/fish546-2015/wiki) 
+  
+* [Week 02 Assignments](https://github.com/sr320/fish546-2015/wiki/02_assignments)    
+* [Week 02 CCS](https://github.com/sr320/fish546-2015/wiki/02_ccs)
+* [Bonus](https://github.com/sr320/fish546-2015/wiki/bonus)
 
 ---
 Notebooks    
