@@ -7,7 +7,7 @@
     
 _Assignments_- [Issues](https://github.com/sr320/fish546-2015/labels/quiz)
 
-_Project Progress_- Your week 2 notebook should some form of primary exploration and analysis completed. This will be discussed and determined Tuesday on a project by project basis.    
+_Project Progress_- Your week 2 notebook will include some form of primary exploration and analysis completed. This will be discussed and determined Tuesday on a project by project basis.    
 
 * Sam -    
 * Jay -     
