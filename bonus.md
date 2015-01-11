@@ -22,6 +22,7 @@ Supplemental information to information covered each week in course. Please cont
 ##markdown
 
 * [Markdown Basics](https://help.github.com/articles/markdown-basics/)
+* [Emoji cheat sheet](http://www.emoji-cheat-sheet.com/)
 
 ##IPython
 While we have not really gone over yet. I great way to start playing with it (and getting more command line experience) is 
