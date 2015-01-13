@@ -1,6 +1,6 @@
 #Core Computational Skills - Git and IPython
 
-**Objective:** Get Git, Really Get it. Play around with IPython so that everyone is comfortable with it and understand what it is.
+**Objective:** Get Git, Really Get it. Play around with IPython so that everyone is comfortable with it and understand what it is. Have analysis pipeline in place.
 
 ---
 
