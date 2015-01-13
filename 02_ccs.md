@@ -21,3 +21,4 @@ Version control is the lab notebook of the digital world: it's what professional
 
 #IPython
   
+* [Rich System Display](http://nbviewer.ipython.org/github/ipython/ipython/blob/1.x/examples/notebooks/Part%205%20-%20Rich%20Display%20System.ipynb)
