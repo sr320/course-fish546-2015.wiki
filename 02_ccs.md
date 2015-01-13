@@ -22,3 +22,11 @@ Version control is the lab notebook of the digital world: it's what professional
 #IPython
   
 * [Rich System Display](http://nbviewer.ipython.org/github/ipython/ipython/blob/1.x/examples/notebooks/Part%205%20-%20Rich%20Display%20System.ipynb)
+* [nbviewer](http://nbviewer.ipython.org)
+* [SageMath Cloud](https://cloud.sagemath.com/)
+
+---
+
+#Blast 
+
+* [Installing Blast](http://nbviewer.ipython.org/github/sr320/austral/blob/master/modules/01-Piura-Annotation/01-Local_BLAST.ipynb)
