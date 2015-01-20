@@ -18,15 +18,21 @@ Supplemental information to information covered each week in course. Please cont
 * [macmanes-lab/Gen711/lab_lessons/Lab1_unix.md](https://github.com/macmanes-lab/Gen711/blob/master/lab_lessons/Lab1_unix.md)
 
 
+#Blast 
 
-##markdown
+* [Installing Blast](http://nbviewer.ipython.org/github/sr320/austral/blob/master/modules/01-Piura-Annotation/01-Local_BLAST.ipynb)
+
+
+##Markdown
 
 * [Markdown Basics](https://help.github.com/articles/markdown-basics/)
 * [Emoji cheat sheet](http://www.emoji-cheat-sheet.com/)
 
 ##IPython
-While we have not really gone over yet. I great way to start playing with it (and getting more command line experience) is 
-[SageMath Cloud](https://cloud.sagemath.com) 
+* [Rich System Display](http://nbviewer.ipython.org/github/ipython/ipython/blob/1.x/examples/notebooks/Part%205%20-%20Rich%20Display%20System.ipynb)
+* [nbviewer](http://nbviewer.ipython.org)
+* [SageMath Cloud](https://cloud.sagemath.com/)
+* [Great Snippets](http://nbviewer.ipython.org/github/chrisalbon/code_py/tree/master/)
 
 
 
