@@ -1,6 +1,6 @@
 #Week 3	
-*Reading*:
-* **Unix Data Tools** BDS 119-162;    
+*Reading*:   
+*  **Unix Data Tools** BDS 119-162;    
 
 *Objective* - Start writing methods section and check in on in initial project bioinformatic analysis.
 >
