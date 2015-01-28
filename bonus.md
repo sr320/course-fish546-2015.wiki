@@ -3,6 +3,9 @@
 Supplemental information to information covered each week in course. Please contribute links and info. Could be as simple a cool trick or tip.
 
 
+##RNA-seq
+* [Comprehensive Guide](http://rnaseq.uoregon.edu/)
+
 ##Git
 * [Reference via SWC](http://sophieclayton.github.io/2015-01-15-uw/novice/ref/02-git.html)
 * [Set Up Git](https://help.github.com/articles/set-up-git/)
