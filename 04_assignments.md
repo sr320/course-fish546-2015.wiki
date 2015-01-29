@@ -13,9 +13,8 @@
 * Will - An annotated transcriptome.
 
     
-_Assignments_- [Issues](https://github.com/sr320/fish546-2015/labels/quiz)
+_Assignments_- [Issues](https://github.com/sr320/fish546-2015/issues?q=is%3Aopen+label%3Aquiz+milestone%3AWeek4)
 
 _Project Progress_- Your repository should have good organization structure and for this week you need have complete a draft version of your entire workflow. 
-
 
 
