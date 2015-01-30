@@ -21,7 +21,7 @@ Supplemental information to information covered each week in course. Please cont
 * [macmanes-lab/Gen711/lab_lessons/Lab1_unix.md](https://github.com/macmanes-lab/Gen711/blob/master/lab_lessons/Lab1_unix.md)
 
 
-#Blast 
+##Blast 
 
 * [Installing Blast](http://nbviewer.ipython.org/github/sr320/austral/blob/master/modules/01-Piura-Annotation/01-Local_BLAST.ipynb)
 
@@ -30,6 +30,8 @@ Supplemental information to information covered each week in course. Please cont
 
 * [Markdown Basics](https://help.github.com/articles/markdown-basics/)
 * [Emoji cheat sheet](http://www.emoji-cheat-sheet.com/)
+* [markdownpad](http://markdownpad.com) - windows
+* [mou](http://25.io/mou/)- mac
 
 ##IPython
 * [Rich System Display](http://nbviewer.ipython.org/github/ipython/ipython/blob/1.x/examples/notebooks/Part%205%20-%20Rich%20Display%20System.ipynb)
