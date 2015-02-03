@@ -10,7 +10,7 @@ Author: Vince Buffalo. -  Supplementary data for the book is available @ https:/
 Weekly Assignments - 30% 	
 Weekly Project Progress - 30%	
 Product (Manuscript)    
-   * _Draft (week 5)_ - 20%		
+   * _Draft (week 6)_ - 20%		
    * _Preprint (week 9)_ - 20%	
    
    	
