@@ -1,6 +1,6 @@
 [Home](https://github.com/sr320/fish546-2015/wiki) 
   
-* [Week 06](https://github.com/sr320/fish546-2015/wiki/06_assignments)    
+* [Week 07](https://github.com/sr320/fish546-2015/wiki/07_assignments)    
 * [Bonus](https://github.com/sr320/fish546-2015/wiki/bonus)
 
 ---
