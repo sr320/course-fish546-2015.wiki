@@ -52,7 +52,9 @@ Methods
 - [ ] Include core code blocks    
 
 Data Records  
-- [ ] **narrarative, explain each data record and location- (ie paragraphs)**
+- [ ] **narrarative, explain each data record and location- (ie paragraphs)**    
+- [ ] **be sure to capture data from std error also - has nice summary**
+
   
 ---
 Will    
