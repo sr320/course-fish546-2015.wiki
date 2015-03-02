@@ -5,7 +5,7 @@
     
 _Assignments_- [Issues](https://github.com/sr320/fish546-2015/labels/quiz)
 
-_Project Progress_- This week there are three expectations. One is revision to your `Workflow` based on comments below and feedback given in class. Second is that you have incorporated all comments into your `Product`. Finally you will need to go ahead and create a directory in your repo labelled `Course_Project` where you will have your `Product` (narrative) and your `Workflow`. This directory will be what is uploaded to FigShare and will constitute 20% of your grade. Note this will not be due until Week 10.
+_Project Progress_- This week there are three expectations. One is revision to your `Workflow` based on comments below and feedback given in class. Second is that you have incorporated all comments into your `Product`. Finally you will need to go ahead and create a directory in your repo labelled `Course_Project` where you will have your `Product` (narrative) and your `Workflow`. This will also include all of your `Data Records` described in your `Product` This directory will be what is uploaded to FigShare and will constitute 20% of your grade. Note this will not be due until Week 10.
 
 
 
