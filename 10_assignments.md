@@ -13,5 +13,14 @@ Primary things that need to be considered
 * Access to raw data as well as primary products created during analysis
 * Make files as independent as possible (that is with title, content)
 * Carefully consider the title for your figshare item.
-* 
 
+
+
+
+
+----
+
+
+
+
+    /Users/sr320/git-repos
