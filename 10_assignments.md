@@ -20,7 +20,3 @@ Primary things that need to be considered
 
 ----
 
-
-
-
-    /Users/sr320/git-repos
